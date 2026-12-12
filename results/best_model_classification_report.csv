@@ -1,0 +1,7 @@
+,precision,recall,f1-score,support
+Iris Setosa,1.0,1.0,1.0,10.0
+Iris Versicolor,1.0,0.9,0.9474,10.0
+Iris Virginica,0.9091,1.0,0.9524,10.0
+accuracy,0.9667,0.9667,0.9667,0.9667
+macro avg,0.9697,0.9667,0.9666,30.0
+weighted avg,0.9697,0.9667,0.9666,30.0

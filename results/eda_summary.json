@@ -1,0 +1,238 @@
+{
+  "overview": {
+    "n_samples": 150,
+    "n_features": 4,
+    "feature_columns": [
+      "SepalLengthCm",
+      "SepalWidthCm",
+      "PetalLengthCm",
+      "PetalWidthCm"
+    ],
+    "target_column": "Species",
+    "species_classes": [
+      "Iris Setosa",
+      "Iris Versicolor",
+      "Iris Virginica"
+    ],
+    "dtypes": {
+      "Id": "int64",
+      "SepalLengthCm": "float64",
+      "SepalWidthCm": "float64",
+      "PetalLengthCm": "float64",
+      "PetalWidthCm": "float64",
+      "Species": "object"
+    }
+  },
+  "missing_values": {
+    "Id": 0,
+    "SepalLengthCm": 0,
+    "SepalWidthCm": 0,
+    "PetalLengthCm": 0,
+    "PetalWidthCm": 0,
+    "Species": 0
+  },
+  "total_missing_values": 0,
+  "duplicate_rows_including_id": 0,
+  "duplicate_measurement_rows": 1,
+  "species_distribution": {
+    "Iris Setosa": 50,
+    "Iris Versicolor": 50,
+    "Iris Virginica": 50
+  },
+  "statistical_summary": {
+    "SepalLengthCm": {
+      "count": 150.0,
+      "mean": 5.8433,
+      "std": 0.8281,
+      "min": 4.3,
+      "25%": 5.1,
+      "50%": 5.8,
+      "75%": 6.4,
+      "max": 7.9
+    },
+    "SepalWidthCm": {
+      "count": 150.0,
+      "mean": 3.0573,
+      "std": 0.4359,
+      "min": 2.0,
+      "25%": 2.8,
+      "50%": 3.0,
+      "75%": 3.3,
+      "max": 4.4
+    },
+    "PetalLengthCm": {
+      "count": 150.0,
+      "mean": 3.758,
+      "std": 1.7653,
+      "min": 1.0,
+      "25%": 1.6,
+      "50%": 4.35,
+      "75%": 5.1,
+      "max": 6.9
+    },
+    "PetalWidthCm": {
+      "count": 150.0,
+      "mean": 1.1993,
+      "std": 0.7622,
+      "min": 0.1,
+      "25%": 0.3,
+      "50%": 1.3,
+      "75%": 1.8,
+      "max": 2.5
+    }
+  },
+  "species_statistical_summary": {
+    "Iris Setosa": {
+      "SepalLengthCm": {
+        "count": 50.0,
+        "mean": 5.006,
+        "std": 0.3525,
+        "min": 4.3,
+        "25%": 4.8,
+        "50%": 5.0,
+        "75%": 5.2,
+        "max": 5.8
+      },
+      "SepalWidthCm": {
+        "count": 50.0,
+        "mean": 3.428,
+        "std": 0.3791,
+        "min": 2.3,
+        "25%": 3.2,
+        "50%": 3.4,
+        "75%": 3.675,
+        "max": 4.4
+      },
+      "PetalLengthCm": {
+        "count": 50.0,
+        "mean": 1.462,
+        "std": 0.1737,
+        "min": 1.0,
+        "25%": 1.4,
+        "50%": 1.5,
+        "75%": 1.575,
+        "max": 1.9
+      },
+      "PetalWidthCm": {
+        "count": 50.0,
+        "mean": 0.246,
+        "std": 0.1054,
+        "min": 0.1,
+        "25%": 0.2,
+        "50%": 0.2,
+        "75%": 0.3,
+        "max": 0.6
+      }
+    },
+    "Iris Versicolor": {
+      "SepalLengthCm": {
+        "count": 50.0,
+        "mean": 5.936,
+        "std": 0.5162,
+        "min": 4.9,
+        "25%": 5.6,
+        "50%": 5.9,
+        "75%": 6.3,
+        "max": 7.0
+      },
+      "SepalWidthCm": {
+        "count": 50.0,
+        "mean": 2.77,
+        "std": 0.3138,
+        "min": 2.0,
+        "25%": 2.525,
+        "50%": 2.8,
+        "75%": 3.0,
+        "max": 3.4
+      },
+      "PetalLengthCm": {
+        "count": 50.0,
+        "mean": 4.26,
+        "std": 0.4699,
+        "min": 3.0,
+        "25%": 4.0,
+        "50%": 4.35,
+        "75%": 4.6,
+        "max": 5.1
+      },
+      "PetalWidthCm": {
+        "count": 50.0,
+        "mean": 1.326,
+        "std": 0.1978,
+        "min": 1.0,
+        "25%": 1.2,
+        "50%": 1.3,
+        "75%": 1.5,
+        "max": 1.8
+      }
+    },
+    "Iris Virginica": {
+      "SepalLengthCm": {
+        "count": 50.0,
+        "mean": 6.588,
+        "std": 0.6359,
+        "min": 4.9,
+        "25%": 6.225,
+        "50%": 6.5,
+        "75%": 6.9,
+        "max": 7.9
+      },
+      "SepalWidthCm": {
+        "count": 50.0,
+        "mean": 2.974,
+        "std": 0.3225,
+        "min": 2.2,
+        "25%": 2.8,
+        "50%": 3.0,
+        "75%": 3.175,
+        "max": 3.8
+      },
+      "PetalLengthCm": {
+        "count": 50.0,
+        "mean": 5.552,
+        "std": 0.5519,
+        "min": 4.5,
+        "25%": 5.1,
+        "50%": 5.55,
+        "75%": 5.875,
+        "max": 6.9
+      },
+      "PetalWidthCm": {
+        "count": 50.0,
+        "mean": 2.026,
+        "std": 0.2747,
+        "min": 1.4,
+        "25%": 1.8,
+        "50%": 2.0,
+        "75%": 2.3,
+        "max": 2.5
+      }
+    }
+  },
+  "correlation_matrix": {
+    "SepalLengthCm": {
+      "SepalLengthCm": 1.0,
+      "SepalWidthCm": -0.1176,
+      "PetalLengthCm": 0.8718,
+      "PetalWidthCm": 0.8179
+    },
+    "SepalWidthCm": {
+      "SepalLengthCm": -0.1176,
+      "SepalWidthCm": 1.0,
+      "PetalLengthCm": -0.4284,
+      "PetalWidthCm": -0.3661
+    },
+    "PetalLengthCm": {
+      "SepalLengthCm": 0.8718,
+      "SepalWidthCm": -0.4284,
+      "PetalLengthCm": 1.0,
+      "PetalWidthCm": 0.9629
+    },
+    "PetalWidthCm": {
+      "SepalLengthCm": 0.8179,
+      "SepalWidthCm": -0.3661,
+      "PetalLengthCm": 0.9629,
+      "PetalWidthCm": 1.0
+    }
+  }
+}

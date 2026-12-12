@@ -1,0 +1,401 @@
+{
+  "metadata": {
+    "best_model_name": "Support Vector Machine",
+    "selection_criterion": "Highest 5-fold stratified CV macro F1-score (tie-break: CV accuracy, lowest CV std)",
+    "feature_columns": [
+      "SepalLengthCm",
+      "SepalWidthCm",
+      "PetalLengthCm",
+      "PetalWidthCm"
+    ],
+    "class_labels": [
+      "Iris Setosa",
+      "Iris Versicolor",
+      "Iris Virginica"
+    ],
+    "random_state": 42,
+    "test_size": 0.2,
+    "train_samples": 120,
+    "test_samples": 30,
+    "cv_folds": 5,
+    "best_model_cv_accuracy": 0.9666666666666668,
+    "best_model_cv_f1_macro": 0.9665359477124185,
+    "best_model_test_accuracy": 0.9666666666666667,
+    "best_model_test_precision_macro": 0.9696969696969697,
+    "best_model_test_recall_macro": 0.9666666666666667,
+    "best_model_test_f1_macro": 0.9665831244778612,
+    "trained_at_utc": "2026-12-12T09:59:54.032047+00:00"
+  },
+  "models": [
+    {
+      "model_name": "Logistic Regression",
+      "cv_folds": 5,
+      "cv_accuracy_mean": 0.9583333333333334,
+      "cv_accuracy_std": 0.029462782549439494,
+      "cv_precision_macro_mean": 0.9644444444444444,
+      "cv_recall_macro_mean": 0.9583333333333334,
+      "cv_f1_macro_mean": 0.9579707438530969,
+      "cv_f1_macro_std": 0.029931688525384564,
+      "cv_fold_accuracies": [
+        0.9583333333333334,
+        1.0,
+        0.9583333333333334,
+        0.9583333333333334,
+        0.9166666666666666
+      ],
+      "test_accuracy": 0.9333333333333333,
+      "test_precision_macro": 0.9333333333333332,
+      "test_recall_macro": 0.9333333333333332,
+      "test_f1_macro": 0.9333333333333332,
+      "test_precision_weighted": 0.9333333333333333,
+      "test_recall_weighted": 0.9333333333333333,
+      "test_f1_weighted": 0.9333333333333333,
+      "classification_report": {
+        "Iris Setosa": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "Iris Versicolor": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1-score": 0.9,
+          "support": 10.0
+        },
+        "Iris Virginica": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1-score": 0.9,
+          "support": 10.0
+        },
+        "accuracy": 0.9333333333333333,
+        "macro avg": {
+          "precision": 0.9333333333333332,
+          "recall": 0.9333333333333332,
+          "f1-score": 0.9333333333333332,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9333333333333333,
+          "support": 30.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "model_name": "K-Nearest Neighbors",
+      "cv_folds": 5,
+      "cv_accuracy_mean": 0.9583333333333334,
+      "cv_accuracy_std": 0.029462782549439494,
+      "cv_precision_macro_mean": 0.9644444444444444,
+      "cv_recall_macro_mean": 0.9583333333333334,
+      "cv_f1_macro_mean": 0.9579707438530969,
+      "cv_f1_macro_std": 0.029931688525384564,
+      "cv_fold_accuracies": [
+        0.9583333333333334,
+        1.0,
+        0.9583333333333334,
+        0.9166666666666666,
+        0.9583333333333334
+      ],
+      "test_accuracy": 0.9333333333333333,
+      "test_precision_macro": 0.9444444444444445,
+      "test_recall_macro": 0.9333333333333332,
+      "test_f1_macro": 0.9326599326599326,
+      "test_precision_weighted": 0.9444444444444445,
+      "test_recall_weighted": 0.9333333333333333,
+      "test_f1_weighted": 0.9326599326599326,
+      "classification_report": {
+        "Iris Setosa": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "Iris Versicolor": {
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1-score": 0.9090909090909091,
+          "support": 10.0
+        },
+        "Iris Virginica": {
+          "precision": 1.0,
+          "recall": 0.8,
+          "f1-score": 0.8888888888888888,
+          "support": 10.0
+        },
+        "accuracy": 0.9333333333333333,
+        "macro avg": {
+          "precision": 0.9444444444444445,
+          "recall": 0.9333333333333332,
+          "f1-score": 0.9326599326599326,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.9444444444444445,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9326599326599326,
+          "support": 30.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "model_name": "Decision Tree",
+      "cv_folds": 5,
+      "cv_accuracy_mean": 0.95,
+      "cv_accuracy_std": 0.018633899812498283,
+      "cv_precision_macro_mean": 0.9570370370370369,
+      "cv_recall_macro_mean": 0.95,
+      "cv_f1_macro_mean": 0.9496047307812013,
+      "cv_f1_macro_std": 0.01915237807058645,
+      "cv_fold_accuracies": [
+        0.9583333333333334,
+        0.9583333333333334,
+        0.9583333333333334,
+        0.9583333333333334,
+        0.9166666666666666
+      ],
+      "test_accuracy": 0.9333333333333333,
+      "test_precision_macro": 0.9333333333333332,
+      "test_recall_macro": 0.9333333333333332,
+      "test_f1_macro": 0.9333333333333332,
+      "test_precision_weighted": 0.9333333333333333,
+      "test_recall_weighted": 0.9333333333333333,
+      "test_f1_weighted": 0.9333333333333333,
+      "classification_report": {
+        "Iris Setosa": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "Iris Versicolor": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1-score": 0.9,
+          "support": 10.0
+        },
+        "Iris Virginica": {
+          "precision": 0.9,
+          "recall": 0.9,
+          "f1-score": 0.9,
+          "support": 10.0
+        },
+        "accuracy": 0.9333333333333333,
+        "macro avg": {
+          "precision": 0.9333333333333332,
+          "recall": 0.9333333333333332,
+          "f1-score": 0.9333333333333332,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.9333333333333333,
+          "recall": 0.9333333333333333,
+          "f1-score": 0.9333333333333333,
+          "support": 30.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          1,
+          9
+        ]
+      ]
+    },
+    {
+      "model_name": "Random Forest",
+      "cv_folds": 5,
+      "cv_accuracy_mean": 0.95,
+      "cv_accuracy_std": 0.03486083443891984,
+      "cv_precision_macro_mean": 0.9585185185185183,
+      "cv_recall_macro_mean": 0.95,
+      "cv_f1_macro_mean": 0.9494055399937753,
+      "cv_f1_macro_std": 0.03547469928676366,
+      "cv_fold_accuracies": [
+        0.9583333333333334,
+        1.0,
+        0.9583333333333334,
+        0.9166666666666666,
+        0.9166666666666666
+      ],
+      "test_accuracy": 0.9,
+      "test_precision_macro": 0.9023569023569024,
+      "test_recall_macro": 0.9,
+      "test_f1_macro": 0.899749373433584,
+      "test_precision_weighted": 0.9023569023569024,
+      "test_recall_weighted": 0.9,
+      "test_f1_weighted": 0.8997493734335839,
+      "classification_report": {
+        "Iris Setosa": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "Iris Versicolor": {
+          "precision": 0.8181818181818182,
+          "recall": 0.9,
+          "f1-score": 0.8571428571428571,
+          "support": 10.0
+        },
+        "Iris Virginica": {
+          "precision": 0.8888888888888888,
+          "recall": 0.8,
+          "f1-score": 0.8421052631578947,
+          "support": 10.0
+        },
+        "accuracy": 0.9,
+        "macro avg": {
+          "precision": 0.9023569023569024,
+          "recall": 0.9,
+          "f1-score": 0.899749373433584,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.9023569023569024,
+          "recall": 0.9,
+          "f1-score": 0.8997493734335839,
+          "support": 30.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          2,
+          8
+        ]
+      ]
+    },
+    {
+      "model_name": "Support Vector Machine",
+      "cv_folds": 5,
+      "cv_accuracy_mean": 0.9666666666666668,
+      "cv_accuracy_std": 0.01863389981249823,
+      "cv_precision_macro_mean": 0.9703703703703702,
+      "cv_recall_macro_mean": 0.9666666666666668,
+      "cv_f1_macro_mean": 0.9665359477124185,
+      "cv_f1_macro_std": 0.018706973929409988,
+      "cv_fold_accuracies": [
+        0.9583333333333334,
+        1.0,
+        0.9583333333333334,
+        0.9583333333333334,
+        0.9583333333333334
+      ],
+      "test_accuracy": 0.9666666666666667,
+      "test_precision_macro": 0.9696969696969697,
+      "test_recall_macro": 0.9666666666666667,
+      "test_f1_macro": 0.9665831244778612,
+      "test_precision_weighted": 0.9696969696969696,
+      "test_recall_weighted": 0.9666666666666667,
+      "test_f1_weighted": 0.9665831244778613,
+      "classification_report": {
+        "Iris Setosa": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 10.0
+        },
+        "Iris Versicolor": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1-score": 0.9473684210526315,
+          "support": 10.0
+        },
+        "Iris Virginica": {
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1-score": 0.9523809523809523,
+          "support": 10.0
+        },
+        "accuracy": 0.9666666666666667,
+        "macro avg": {
+          "precision": 0.9696969696969697,
+          "recall": 0.9666666666666667,
+          "f1-score": 0.9665831244778612,
+          "support": 30.0
+        },
+        "weighted avg": {
+          "precision": 0.9696969696969696,
+          "recall": 0.9666666666666667,
+          "f1-score": 0.9665831244778613,
+          "support": 30.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ],
+        [
+          0,
+          0,
+          10
+        ]
+      ]
+    }
+  ]
+}

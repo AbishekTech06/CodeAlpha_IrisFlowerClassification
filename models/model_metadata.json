@@ -1,0 +1,27 @@
+{
+  "best_model_name": "Support Vector Machine",
+  "selection_criterion": "Highest 5-fold stratified CV macro F1-score (tie-break: CV accuracy, lowest CV std)",
+  "feature_columns": [
+    "SepalLengthCm",
+    "SepalWidthCm",
+    "PetalLengthCm",
+    "PetalWidthCm"
+  ],
+  "class_labels": [
+    "Iris Setosa",
+    "Iris Versicolor",
+    "Iris Virginica"
+  ],
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_samples": 120,
+  "test_samples": 30,
+  "cv_folds": 5,
+  "best_model_cv_accuracy": 0.9666666666666668,
+  "best_model_cv_f1_macro": 0.9665359477124185,
+  "best_model_test_accuracy": 0.9666666666666667,
+  "best_model_test_precision_macro": 0.9696969696969697,
+  "best_model_test_recall_macro": 0.9666666666666667,
+  "best_model_test_f1_macro": 0.9665831244778612,
+  "trained_at_utc": "2026-12-12T09:59:54.032047+00:00"
+}
